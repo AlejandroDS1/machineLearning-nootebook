@@ -1,4 +1,9 @@
+# Machine Learning
+
+These are projects made for the machine learning subject at the University of Barcelona. The goal of the subject is to give an introduction to machine learning.
+
 **Computer Science** (Fall 2024)
+
 
 **Professor:** Santi Seguí 
 
